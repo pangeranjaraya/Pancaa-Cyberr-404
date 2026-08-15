@@ -1,0 +1,18 @@
+{
+  "name": "pancaa-codingg-v9-premium",
+  "version": "9.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node start-v9.js",
+    "setup": "node setup-v9.js",
+    "dev": "node start-v9.js"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.70",
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "multer": "^2.0.0"
+  }
+}

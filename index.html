@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#050611"><meta name="description" content="PANCAA Codingg V5.0 Premium"><title>PANCAA • V7.5 PREMIUM</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<canvas id="spaceCanvas" aria-hidden="true"></canvas>
+<div class="moon-scene" aria-hidden="true"><div class="moon-glow"></div><div class="moon"></div></div>
+<div class="stars-label" aria-hidden="true">PANCAA • V7.5 PREMIUM</div>
+<header>
+  <a class="logo" href="#home">PANCAA</a>
+  <nav id="nav">
+    <a class="active" href="#home">Home</a><a href="#learning">Learning</a><a href="#japanese">日本語</a><a href="#quran">Al-Qur'an</a><a href="#story">Cerita</a><a href="#tools">Tools</a><a href="#music">Music</a><a href="#storage">Storage</a><a href="#profile">Profile</a>
+  </nav>
+  <div class="header-actions"><span id="clock">--:--:-- WIB</span><button class="hamb" id="hamb">☰</button></div>
+</header>
+<main>
+<section id="home" class="page active home">
+  <div class="home-img"><img src="main.jpg" alt="PANCAA"></div>
+  <div class="home-content"><p class="eyebrow">WELCOME TO PANCAA • V7.5 PREMIUM</p><h1>Hi, It's <span>PANCAA</span></h1><h2 class="typing">I'm a <span id="typingWord">Coding Learner</span></h2><p>Ruang belajar digital dengan tampilan V4.2 yang tetap menyala, tetapi struktur menu dan halaman dibuat serapi buku V3.1.</p>
+  <div class="home-meta"><span>🕒 <b id="homeClock">--:--:--</b> WIB</span><span>📍 Indonesia / Jakarta</span></div>
+  <div class="social"><a href="https://whatsapp.com/channel/0029VbDLUXqCXC3RQKZoJx1y" target="_blank">WhatsApp</a><a href="#learning">Books</a><button id="musicBtn">🔇 MUSIC OFF</button></div><a class="btn" href="#learning">MULAI BELAJAR</a></div>
+</section>
+
+<section id="learning" class="page"><div class="heading"><p class="eyebrow">BOOK ENGINE</p><h2>Belajar seperti membaca buku.</h2><p>Pilih satu buku. Setiap bab mempunyai penjelasan, contoh kode yang berbeda, cara berpikir, latihan, dan navigasi halaman.</p></div><div id="bookGrid" class="cards"></div><div id="reader" class="reader hidden"></div></section>
+
+<section id="japanese" class="page"><div class="heading"><p class="eyebrow">日本語 • JAPANESE SELF STUDY</p><h2>Bahasa Jepang dari nol sampai mandiri.</h2><p>Romaji/A–Z sebagai jembatan, lalu Hiragana, Katakana, tata bahasa, kosakata, Kanji dasar, membaca, menulis, mendengar, berbicara dan latihan otodidak.</p></div><div class="japan-stats"><b>80+<small> halaman</small></b><b>ひらがな<small> Hiragana</small></b><b>カタカナ<small> Katakana</small></b><b>漢字<small> Kanji dasar</small></b></div><div id="japanBook" class="reader"></div></section>
+
+<section id="quran" class="page"><div class="heading"><p class="eyebrow">AL-QUR'AN • EQURAN.ID</p><h2>Cari surat dan ayat dengan rapi.</h2><p>Pencarian tidak langsung memenuhi layar. Pilih surat, cari kata/ayat, buka hasil, lalu bersihkan kapan saja.</p></div>
+  <div class="quran-panel"><div class="search-row"><input id="quranSearch" placeholder="Cari nama surat atau kata..." autocomplete="off"><button class="btn" id="quranSearchBtn">🔎 CARI</button><button class="btn secondary" id="quranClear">🧹 BERSIHKAN</button></div><div id="surahGrid" class="surah-grid"></div><div id="quranResult" class="quran-result hidden"></div></div>
+</section>
+
+<section id="story" class="page"><div class="heading"><p class="eyebrow">NOVEL • CINTA SETIA DAN MANTAN YANG TELAH HILANG</p><h2>Sebuah cerita yang berjalan halaman demi halaman.</h2><p>Vibes cerita berubah: hangat, senang, sakit hati, kehilangan, bangkit dan selesai. Baca perlahan seperti novel.</p></div><div class="story-layout"><aside id="storyList" class="story-list"></aside><article id="storyReader" class="story-reader"></article></div></section>
+
+<section id="tools" class="page"><div class="heading"><p class="eyebrow">TOOLS CENTER</p><h2>Semua feature tambahan di satu tempat.</h2><p>Feature inti dipisahkan dari pembelajaran. Plugin yang kamu upload dari Storage juga akan muncul otomatis di sini setelah refresh.</p></div><div class="tool-categories"><button class="filter active" data-filter="all">Semua</button><button class="filter" data-filter="media">Media</button><button class="filter" data-filter="utility">Utility</button><button class="filter" data-filter="plugin">Plugin</button></div><div id="builtinTools" class="cards tool-grid"></div><div id="pluginTools" class="cards tool-grid"></div></section>
+
+<section id="music" class="page"><div class="heading"><p class="eyebrow">PANCA MUSIC • SPOTIFY</p><h2>Search, queue, and play your music.</h2><p>Login Spotify untuk menghubungkan player resmi. Hasil pencarian berasal dari katalog Spotify dan playback memakai Spotify Web Playback SDK.</p></div><div id="pancaMusicApp" class="panca-music"></div></section>
+
+<section id="storage" class="page"><div class="heading"><p class="eyebrow">PLUGIN STORAGE</p><h2>Tambah feature tanpa rombak website.</h2><p>Login admin lokal, seret file <b>.js</b>, upload, lalu refresh. Plugin tetap tersimpan di folder <code>public/plugins</code>.</p></div><div class="storage-card"><div id="drop" class="drop">📦<strong>Seret file plugin .js ke sini</strong><span>atau pilih file dari HP</span><input type="file" id="pluginFile" accept=".js"></div><div class="storage-actions"><input id="pin" type="password" placeholder="PIN admin"><button class="btn" id="loginPlugin">LOGIN STORAGE</button><button class="btn" id="uploadPlugin">UPLOAD</button></div><p id="storageMsg"></p><div id="pluginList"></div></div><div class="warning">⚠️ Plugin JavaScript dapat menjalankan kode di halaman. Hanya upload plugin yang kamu buat dan percaya.</div></section>
+</main>
+<footer><span>PANCAA V8.0 PREMIUM • Learn • Build • Create</span><a href="https://whatsapp.com/channel/0029VbDLUXqCXC3RQKZoJx1y" target="_blank">JOIN WHATSAPP</a></footer>
+<audio id="bgMusic" loop preload="auto"><source src="https://files.catbox.moe/hrnnbz.m4a" type="audio/mp4"></audio>
+<script src="https://sdk.scdn.co/spotify-player.js"></script><script src="/data/japanese.js"></script><script src="/plugins/panca-v7-premium.js"></script><script src="/plugins/panca-music-v7.5.js"></script><script src="/app.js"></script>
+</body></html>

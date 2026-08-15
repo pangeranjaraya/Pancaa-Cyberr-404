@@ -1,0 +1,4 @@
+window.PANCA_SPOTIFY_CONFIG = {
+  CLIENT_ID: "ISI_CLIENT_ID_KAMU",
+  PLAYLIST_ID: "7z8EY48akQHfnbCaixObia"
+};
